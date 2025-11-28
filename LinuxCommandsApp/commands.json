@@ -1,0 +1,58 @@
+[
+  {
+    "name": "ls",
+    "description": "Lists files and directories in the current working directory.",
+    "category": "navigation",
+    "example": "ls -la",
+    "notes": "Use -a to show hidden files and -l for long format."
+  },
+  {
+    "name": "cd",
+    "description": "Changes the current working directory.",
+    "category": "navigation",
+    "example": "cd /home/student/Documents",
+    "notes": "Use cd .. to go up one directory level."
+  },
+  {
+    "name": "pwd",
+    "description": "Prints the full path of the current working directory.",
+    "category": "navigation",
+    "example": "pwd",
+    "notes": "Helpful to confirm your location in the filesystem."
+  },
+  {
+    "name": "mkdir",
+    "description": "Creates a new directory.",
+    "category": "filesystem",
+    "example": "mkdir projects",
+    "notes": "Use -p to create parent directories as needed."
+  },
+  {
+    "name": "rm",
+    "description": "Removes files or directories.",
+    "category": "filesystem",
+    "example": "rm file.txt",
+    "notes": "Use rm -r with extreme caution for removing directories."
+  },
+  {
+    "name": "cp",
+    "description": "Copies files or directories from one location to another.",
+    "category": "filesystem",
+    "example": "cp source.txt backup.txt",
+    "notes": "Use -r to copy directories recursively."
+  },
+  {
+    "name": "mv",
+    "description": "Moves or renames files or directories.",
+    "category": "filesystem",
+    "example": "mv oldname.txt newname.txt",
+    "notes": "Can be used both for moving and renaming."
+  },
+  {
+    "name": "grep",
+    "description": "Searches for lines that match a pattern in files.",
+    "category": "search",
+    "example": "grep \"main\" Program.cs",
+    "notes": "Use -i for case-insensitive and -r for recursive search."
+  }
+]
